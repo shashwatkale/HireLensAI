@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Node
+node_modules/
+dist/
+
+# Model weights
+*.safetensors
+Qwen3-Embedding-0.6B/
+
+# Uploads & results
+uploads/*
+!uploads/.gitkeep
+evaluation/results/
+
+# Misc
+.DS_Store
+*.log

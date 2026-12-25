@@ -1,0 +1,32 @@
+[
+  {
+    "query_id": "rag_001",
+    "job_title": "Generative AI Engineer",
+    "query": "Python LangChain RAG vector databases FastAPI LLM integration production AI applications",
+    "relevant_candidates": {
+      "a0661f6c-c21f-47eb-a238-427e04a0dcb7": 3,
+      "9c471298-c7bc-4675-983b-636a49e01af4": 2,
+      "a2b131dd-97a1-488d-8c34-4b0d634f52d3": 0
+    }
+  },
+  {
+    "query_id": "rag_002",
+    "job_title": "Python Backend Engineer",
+    "query": "Python FastAPI REST APIs PostgreSQL Docker Redis backend development",
+    "relevant_candidates": {
+      "a2b131dd-97a1-488d-8c34-4b0d634f52d3": 3,
+      "a0661f6c-c21f-47eb-a238-427e04a0dcb7": 2,
+      "9c471298-c7bc-4675-983b-636a49e01af4": 1
+    }
+  },
+  {
+    "query_id": "rag_003",
+    "job_title": "NLP and Information Retrieval Engineer",
+    "query": "PyTorch HuggingFace BM25 hybrid retrieval cross-encoder reranking Qdrant",
+    "relevant_candidates": {
+      "9c471298-c7bc-4675-983b-636a49e01af4": 3,
+      "a0661f6c-c21f-47eb-a238-427e04a0dcb7": 1,
+      "a2b131dd-97a1-488d-8c34-4b0d634f52d3": 0
+    }
+  }
+]

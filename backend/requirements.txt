@@ -1,0 +1,47 @@
+# API and server
+fastapi[standard]
+uvicorn[standard]
+python-multipart
+
+# Configuration and validation
+pydantic
+pydantic-settings
+python-dotenv
+
+# LangChain and LangGraph
+langchain
+langchain-core
+langchain-ollama
+langchain-text-splitters
+langgraph
+langgraph-checkpoint-postgres
+
+# Vector database
+qdrant-client
+
+# Database
+sqlalchemy
+psycopg[binary,pool]
+alembic
+
+# Resume parsing
+pymupdf
+python-docx
+
+# Contact validation & auth
+phonenumbers
+pyjwt
+
+# Retrieval
+rank-bm25
+sentence-transformers
+
+# HTTP
+httpx
+
+# Testing
+pytest
+pytest-asyncio
+
+# Code quality
+ruff
